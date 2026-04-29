@@ -1,5 +1,5 @@
 const tabBtns = document.querySelectorAll('.tab-btn');
-const tabContents = document.querySelectorAll('.tab-content');
+const tabContents = document.querySelectorAll('.tab-content'); 
 
 tabBtns.forEach((btn) => {
     btn.addEventListener('click', (e) => {
