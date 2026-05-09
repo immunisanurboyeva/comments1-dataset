@@ -9,7 +9,6 @@ tabBtns.forEach((btn) => {
         tabBtns.forEach((btnI) => {
             btnI.classList.remove('active');
         });
-
         btn.classList.add('active');
 
         tabContents.forEach((content) => {
